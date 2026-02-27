@@ -72,7 +72,7 @@ A unique, secure marketplace built specifically for New Horizon College of Engin
 - Node.js 18+ and npm
 - Modern web browser with WebXR support (for AR features)
 - Google Maps API Key (for campus map feature)
-- MongoDB Atlas account (free tier available)
+-MySQL
 
 ### Installation
 
